@@ -1,0 +1,111 @@
+(footprint "GND_Symbol_Label_1.5mm_SilkScreen"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Ground symbol with GND label, 1.5mm tall, silkscreen only")
+	(tags "ground gnd symbol label silkscreen")
+	(property "Reference" "REF**"
+		(at 0 -1.95 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "93945097-09eb-4448-8a10-6eee89509932")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GND_Symbol_Label_1.5mm_SilkScreen"
+		(at 0 1.95 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "25da48dc-848e-4275-89bd-57ea4d8cc7eb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "efaadd0b-83b1-4590-aeba-7597ebe22f43")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b97c28e8-7f23-4128-b652-30e4325ea94f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.825 -0.75)
+		(end -0.825 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b8d43b06-bc79-4cca-ac1c-b8a02bd95adc")
+	)
+	(fp_line
+		(start -1.575 0)
+		(end -0.075 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a2eb694-6bea-4a26-b0af-6e684e10174e")
+	)
+	(fp_line
+		(start -1.29 0.33)
+		(end -0.36 0.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "952025dc-45ba-4560-87f4-0d2d694dc165")
+	)
+	(fp_line
+		(start -1.02 0.66)
+		(end -0.63 0.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "96357433-1d00-4e8d-9b1e-9a336fbe0e23")
+	)
+	(fp_text user "GND"
+		(at 0.225 0 0)
+		(layer "F.SilkS")
+		(uuid "44aab014-077f-4820-a4fc-915440ade658")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+			(justify left)
+		)
+	)
+	(embedded_fonts no)
+)

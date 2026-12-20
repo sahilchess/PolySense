@@ -1,0 +1,99 @@
+(footprint "GND_Symbol_1.5mm_SilkScreen"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Ground symbol, 1.5mm tall, silkscreen only")
+	(tags "ground gnd symbol silkscreen")
+	(property "Reference" "REF**"
+		(at 0 -1.95 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "7b2ed8a1-de3b-4de2-a6e1-a7394902684d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "GND_Symbol_1.5mm_SilkScreen"
+		(at 0 1.95 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9906f1ca-b44a-4a9e-aefb-83cfb66b451f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a07a0d34-31cd-4a09-b3de-1c131de246e1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "10673b8d-28dc-4334-8b36-047c98702590")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start 0 -0.75)
+		(end 0 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b798e5e9-197d-470f-9619-eb67e22b57e7")
+	)
+	(fp_line
+		(start -0.75 0)
+		(end 0.75 0)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c7da05e4-bc69-4e23-b863-e64ab8fb342a")
+	)
+	(fp_line
+		(start -0.465 0.33)
+		(end 0.465 0.33)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9ab0351c-f202-4879-84f0-15a438795f56")
+	)
+	(fp_line
+		(start -0.195 0.66)
+		(end 0.195 0.66)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be60d2ee-9013-4e1d-8b22-523bd4d1ef18")
+	)
+	(embedded_fonts no)
+)
