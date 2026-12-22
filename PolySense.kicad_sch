@@ -4952,7 +4952,7 @@
 	)
 	(text_box "Lines"
 		(exclude_from_sim no)
-		(at 17.78 199.39 0)
+		(at 12.7 113.03 0)
 		(size 92.71 59.69)
 		(margins 0.9525 0.9525 0.9525 0.9525)
 		(stroke
